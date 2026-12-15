@@ -1,6 +1,6 @@
 # RedSocket
 
-![Cyberpunk 2077](https://img.shields.io/badge/Cyberpunk%202077-v2.5-blue)
+![Cyberpunk 2077](https://img.shields.io/badge/Cyberpunk%202077-v2.51-blue)
 ![GitHub License](https://img.shields.io/github/license/rayshader/cp2077-red-socket)
 [![Donate](https://img.shields.io/badge/donate-buy%20me%20a%20coffee-yellow)](https://www.buymeacoffee.com/lpfreelance)
 
@@ -18,15 +18,15 @@ for CET.
 # Getting started
 
 ## Compatibility
-- Cyberpunk 2077 v2.5
-- [RED4ext] v1.31.0+
+- Cyberpunk 2077 v2.51
+- [RED4ext] v1.32.0+
 - [Redscript] 0.5.32+
-- [Cyber Engine Tweaks] 1.38.0+
+- [Cyber Engine Tweaks] 1.39.0+
 
 ## Installation
 1. Install requirements:
-- [RED4ext] v1.31.0+
-- [Cyber Engine Tweaks] 1.38.0+
+- [RED4ext] v1.32.0+
+- [Cyber Engine Tweaks] 1.39.0+
 
 2. Extract the [latest archive] into the Cyberpunk 2077 directory.
 
@@ -227,7 +227,7 @@ Contributions are welcome, feel free to fill an issue or a PR.
 1. Install requirements:
 - XMake
 - Visual Studio 2022+
-- [red-cli] v0.4.0+
+- [red-cli] v0.5.0+
 2. Configure project with:
 ```shell
 xmake -y
